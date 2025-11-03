@@ -46,6 +46,7 @@ src
 .cache
 *.lprof
 *.prof
+*.md~
 
 MUJOCO_LOG.TXT
 rope2d.py
