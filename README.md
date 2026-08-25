@@ -1,3 +1,5 @@
+
+
 # 🚗 Adjacency-Aware Deep Reinforcement Learning for Centralized Vehicle Repositioning
 
 --- 
@@ -14,6 +16,8 @@
 --- 
 
 ## 🔍 Overview 
+
+This repository presents an adjacency-aware deep reinforcement learning approach for centralized vehicle repositioning.
 
 ## 📅 Code & Dataset Availability
 
